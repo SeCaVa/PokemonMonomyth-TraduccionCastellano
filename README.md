@@ -7,13 +7,24 @@ Traducción no oficial al **castellano de España** de **Pokémon Monomyth**, el
 > Este parche **solo traduce los textos y los gráficos con texto** y hace los ajustes imprescindibles para que el
 > castellano quepa y se vea bien. Si te gusta el juego, apoya el proyecto original en https://monomyth.jp.
 
-**Estado: en preparación (v0.1).** Todavía no hay parche publicado.
+**Versión actual: v0.1** (primera versión).
 
-## Cómo jugar (cuando salga la primera versión)
+## Cómo jugar
 
-El repositorio solo contendrá el parche `.bps`, que se aplicará **directamente sobre Pokémon Emerald (USA, Europe)**
-(CRC32 `1F1C08FB`) con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o el
-[parcheador web](https://secava.github.io/secava-parcheador/). Aquí no se distribuyen ROMs.
+1. Consigue tu propia copia de **Pokémon Emerald (USA, Europe)** (CRC32 `1F1C08FB`). Aquí no se distribuyen ROMs.
+2. Descarga el parche `.bps` de la [última versión](../../releases/latest).
+3. Aplica el parche **directamente sobre la Esmeralda** con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
+   No hace falta parchear antes el hack en inglés: el parche ya lo lleva todo.
+4. La ROM resultante debe dar CRC32 `E27FB6C4`.
+
+## Qué está traducido
+
+- Diálogos de todo el juego (incluidos los textos comprimidos del hack), carteles, menús y mensajes de combate.
+- Objetos, movimientos, habilidades y Pokédex con los nombres oficiales actuales en castellano.
+- Los Fakemon propios del hack conservan su nombre original salvo cuando tiene una traducción literal clara.
+- Gráficos con texto de la interfaz (menú START, Pokédex, resumen, PC…).
+
+Si encuentras un fallo, abre una *issue* con una captura y dónde ocurre.
 
 ## Créditos
 
