@@ -7,7 +7,7 @@ Traducción no oficial al **castellano de España** de **Pokémon Monomyth**, el
 > Este parche **solo traduce los textos y los gráficos con texto** y hace los ajustes imprescindibles para que el
 > castellano quepa y se vea bien. Si te gusta el juego, apoya el proyecto original en https://monomyth.jp.
 
-**Versión actual: v0.2**.
+**Versión actual: v0.3**.
 
 ## Cómo jugar
 
@@ -15,7 +15,7 @@ Traducción no oficial al **castellano de España** de **Pokémon Monomyth**, el
 2. Descarga el parche `.bps` de la [última versión](../../releases/latest).
 3. Aplica el parche **directamente sobre la Esmeralda** con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
    No hace falta parchear antes el hack en inglés: el parche ya lo lleva todo.
-4. La ROM resultante debe dar CRC32 `EF6412F6`.
+4. La ROM resultante debe dar CRC32 `47489874`.
 
 ## Qué está traducido
 
