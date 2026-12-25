@@ -7,15 +7,16 @@ Traducción no oficial al **castellano de España** de **Pokémon Monomyth**, el
 > Este parche **solo traduce los textos y los gráficos con texto** y hace los ajustes imprescindibles para que el
 > castellano quepa y se vea bien. Si te gusta el juego, apoya el proyecto original en https://monomyth.jp.
 
-**Versión actual: v0.83**.
+**Versión actual: v0.84**.
 
 ## Cómo jugar
 
 1. Consigue tu propia copia de **Pokémon Emerald (USA, Europe)** (CRC32 `1F1C08FB`). Aquí no se distribuyen ROMs.
-2. Descarga el parche `.bps` de la [última versión](../../releases/latest).
+2. Descarga el parche `.bps` de la [última versión](../../releases/latest), o parchea directamente en el navegador con el
+   [parcheador web](https://secava.github.io/secava-parcheador/).
 3. Aplica el parche **directamente sobre la Esmeralda** con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
    No hace falta parchear antes el hack en inglés: el parche ya lo lleva todo.
-4. La ROM resultante debe dar CRC32 `C59263D4`.
+4. La ROM resultante debe dar CRC32 `4CCFC465`.
 
 ## Qué está traducido
 
